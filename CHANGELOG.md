@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/). Before 1.0, a minor version may change the API.
 
+## [0.2.0] - 2026-12-28
+
+- Apply the approved GouveaTech source-available license terms. The published `v0.1.0` release remains under MIT.
+- Update installation guidance to select the source-available series.
+- No PHP API or runtime requirements changed.
+
 ## [0.1.0] - 2026-12-16
 
 First public pre-release.

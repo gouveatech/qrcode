@@ -1,7 +1,7 @@
 # GouveaTech QR Code
 
 [![CI](https://github.com/gouveatech/qrcode/actions/workflows/ci.yml/badge.svg)](https://github.com/gouveatech/qrcode/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: source-available](https://img.shields.io/badge/license-source--available-orange.svg)](LICENSE)
 
 A lightweight, framework-agnostic PHP QR Code generation library with configurable error correction, automatic version selection, SVG and PNG output, and zero runtime package dependencies.
 
@@ -16,7 +16,7 @@ A lightweight, framework-agnostic PHP QR Code generation library with configurab
 ## Installation
 
 ```bash
-composer require gouveatech/qrcode
+composer require gouveatech/qrcode:^0.2.0
 ```
 
 ## Quick start
@@ -334,4 +334,4 @@ Sources, versions and design notes: [docs/REFERENCES.md](docs/REFERENCES.md) and
 
 ## License
 
-[MIT](LICENSE)
+Version `0.2.0` is source-available under the MIT License, Commons Clause 1.0 and GouveaTech Commercial Integration and Attribution Addendum 1.0. It permits free use, study, modification, redistribution and integration into commercial software and paid SaaS products with substantial independent functionality, including where QR Code contributes substantially to product value. Selling or hosting QR Code itself, or a substantially equivalent renamed or mechanically modified package, remains restricted. Preserve original notices and identify authorship accurately. The published `v0.1.0` release remains under its original MIT terms. This is not an OSI-approved Open Source license. See [LICENSE](LICENSE).
